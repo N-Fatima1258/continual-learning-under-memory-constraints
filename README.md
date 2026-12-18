@@ -57,7 +57,7 @@ These copies retain the saved research outputs. Colab session metadata and inter
 
 Each dataset has 54,000 training, 6,000 validation and 10,000 test images. Five stages introduce consecutive label pairs. The models train for three epochs per task using Adam with a learning rate of 0.001. Seeds are 42, 123 and 2026. EWC and LwF settings were selected on a smaller training subset and one seed. Replay adds 16 stored examples per update from stage 2 onwards. Strategy storage measures retained tensors and excludes optimizer state and temporary allocations.
 
-The class order was fixed, model capacities differ and replay adds computation. The results describe this protocol. Three seeds provide limited evidence about variability. This project evaluates existing methods and makes no claim of a new algorithm.
+The class order was fixed, model capacities differ and replay adds computation. The results describe this protocol. Three seeds provide limited evidence about variability. This study contributes a reproducible comparative evaluation of established continual learning strategies, examining the trade-offs between knowledge retention, memory consumption and computational efficiency.
 
 ## References and data
 
